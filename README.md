@@ -1,3 +1,5 @@
+<p align="center"><img src="docs/assets/banner.png" alt="uScrape banner" width="100%"></p>
+
 # uScrape
 
 **A desktop app that crawls a website and tells you which keywords appear on which pages, and how often.**
